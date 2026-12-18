@@ -6,6 +6,9 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="ClearCycle Apps — Private, zero-login finance, tax, invoicing, and landlord apps built natively for iPhone, iPad, and Mac.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <title>ClearCycle Apps — Private Finance &amp; Operations Apps for Apple Devices</title>
   <style>
     :root {
@@ -49,6 +52,8 @@
       padding: 64px 0 42px;
       text-align: center;
     }
+    .brand { display: block; margin-bottom: 22px; }
+    .brand img { height: clamp(34px, 6vw, 46px); width: auto; }
     .eyebrow {
       display: inline-block;
       padding: 6px 14px;
@@ -227,7 +232,10 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="eyebrow">ClearCycle Apps</div>
+      <picture class="brand">
+        <source srcset="brand/clearcycle-lockup-oneline-dark.svg" media="(prefers-color-scheme: dark)">
+        <img src="brand/clearcycle-lockup-oneline-light.svg" alt="ClearCycle Apps" height="46">
+      </picture>
       <h1>Private Finance &amp; Ops Apps.<br>Zero Bank Logins.</h1>
       <p class="lead">Fast, native Swift apps for iPhone, iPad, and Mac. No cloud accounts, no Plaid credentials, no ads, and no tracking — your numbers stay strictly on your devices and your personal iCloud.</p>
       <div class="pledge">
